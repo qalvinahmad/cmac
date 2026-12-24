@@ -4,6 +4,8 @@
 <p align="center"><b>Uninstall a Mac app, down to the roots.</b><br>
 Swift · SwiftUI · macOS 13 or later</p>
 
+<p align="center"><img src="promo.gif" width="720" alt="CMac promo"></p>
+
 > 🇮🇩 Aplikasi macOS untuk menghapus aplikasi beserta sisa filenya. Semua dipindahkan ke Trash, jadi masih bisa dikembalikan.
 
 ## About
@@ -19,6 +21,15 @@ space they take, and moves the ones you tick to the Trash.
 - Leaves name-only matches and shared group containers unticked
 - Never lists Apple apps; asks for the administrator password only for system files
 - Nothing is deleted permanently
+- Overview with donut charts by type and by app, free disk space, and last opened dates
+
+## Screenshots
+
+| | |
+|---|---|
+| ![](assets/previews/preview-1.png) | ![](assets/previews/preview-2.png) |
+| ![](assets/previews/preview-3.png) | ![](assets/previews/preview-4.png) |
+| ![](assets/previews/preview-5.png) | ![](assets/previews/preview-6.png) |
 
 ## Not covered
 
@@ -27,7 +38,7 @@ Homebrew records, and leftovers of apps removed earlier.
 
 ## Availability
 
-A downloadable package and screenshots are not published yet.
+A downloadable package is not published yet.
 
 ## Source code
 
