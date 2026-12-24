@@ -38,7 +38,9 @@ Homebrew records, and leftovers of apps removed earlier.
 
 ## Availability
 
-A downloadable package is not published yet.
+Download [CMac.dmg](CMac.dmg) (version 1.1.0, Apple silicon and Intel), open it and drag CMac to Applications.
+
+The app is not notarized by Apple, so macOS blocks the first launch. Open System Settings, Privacy & Security, and choose Open Anyway.
 
 ## Source code
 
