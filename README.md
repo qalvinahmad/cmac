@@ -49,3 +49,5 @@ The code lives in a private repository. Access can be arranged on request.
 ## Author
 
 **Alvin Ahmad** · [github.com/qalvinahmad](https://github.com/qalvinahmad)
+
+<p><img src="assets/source/private-repo.png" width="720" alt="Private source repository on GitHub"></p>
